@@ -76,7 +76,7 @@ Add `wallet=Miner` to your `bitcoin.conf` so it's automatically loaded in the fu
 
 Download `sv2-tp` or build it from source:
 
-- https://github.com/Sjors/sv2-tp/releases
+- https://github.com/stratum-mining/sv2-tp/releases
 - extract into the workshop directory
 
 Open a new terminal tab and sanity check it:
